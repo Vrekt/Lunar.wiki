@@ -8,3 +8,9 @@ Lets start by setting up Lunar. You can find a tutorial on that [here](https://g
 Before we can continue on with our game there are a few more things to get out of the way first.
 Lets start by creating a new ` GameState `, which is the core of our project. It handles just about everything for each level. [GameStates tutorial](https://github.com/Vrekt/Lunar/wiki/gamestates)
 
+Next we must get textures for our game. We must also create a new world where we can roam around on.
+[HERE](https://github.com/Vrekt/Lunar/wiki/worlds-and-tiles) is the tutorial for creating worlds and tiles.
+
+# Creating animations
+Animations are essential for characters in your game, while this isn't required animations make your game look more polished. [HERE](https://github.com/Vrekt/Lunar/wiki/animations) is where you can find the animation tutorial.
+
