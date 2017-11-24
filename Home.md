@@ -1,12 +1,6 @@
-Welcome to the Lunar wiki!
+Welcome to the Lunar wiki! Here you will find tutorials and guides for Lunar.
+If you are unsure of something or need something to be added please open an issue or join the Discord.
 
-Here are a few things to get you setup with Lunar.
-
-# Getting Started
-Setting up Lunar for use is very simple, check out these guides.
-Getting Started: https://github.com/Vrekt/Lunar/wiki/Getting-started
-
-GameStates: https://github.com/Vrekt/Lunar/wiki/The-GameState-class
-
-
+# Setting up Lunar for use
+Lets start by setting up Lunar. You can find a tutorial on that [here](https://github.com/Vrekt/Lunar/wiki/getting-started-with-the-Game-class)
 
