@@ -1,15 +1,12 @@
-GameStates are the base of your project. This is where you will store everything preferably. 
-Things like worlds, entities, etc are stored here. GameStates also include two methods:
-* ` onDraw(Graphics graphics); ` handles drawing things, not automatically though. Its up to you to handle what to call.
-For example in the constructor of the drawing method you would draw the world.
+GameStates are the core of your project. GameStates hold much of your games data for that level/state.
+GameStates also include instances to your worlds and entities.
+Below are the abstract methods you must implement when creating a new GameState.
 
-* ` onTick(); ` handles updating things, stuff like entities, maybe the time, etc. This is also not automatic, its up to you.
-For example in the constructor of the tick method you would update the world and its entities.
+* ` onDraw(Graphics graphics); ` Handles drawing things to the screen.
 
-GameStates also include a priority field. This is the order in which GameStates are called.
-If I had a GameState with a priority of 0, its getting called first. If I had another GameState with a priority of 3,
-then everything before that is called first. This is useful for if your GameState isnt as important and doesn't need to be called
-frequently. 
+* ` onTick(); ` Handles updating things, such as entities, worlds, etc.
+
+GameStates also have a priority assigned with them, this is defined as a number. ` 0 ` would be the lowest priority, which would get called first.
 
 Here is an example of a basic GameState.
 
