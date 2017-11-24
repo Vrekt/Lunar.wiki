@@ -1,14 +1,13 @@
 # Animations
-The AnimationManager handles the animations.
-
-Lets create a new SpriteManager with our character spritesheet.
+Lets start with the `AnimationManager`. This handles storing and playing animations.
+Below I have created new `SpriteManager` object that will load all of our character animations.
 
 ```java
 private SpriteManager characters = new SpriteManager(
 			SpriteManager.load("C:\\Users\\Vrekt\\Desktop\\characters.png"));
 ```
 
-Now we can start, lets create an animation for each direction.
+Now lets start by loading the characters in and assigning the animations.
 
 ```java
 private Animation up;
@@ -17,7 +16,8 @@ private Animation left;
 private Animation right;
 ```
 
-Now with the SpriteManager we can put the getMultipleSprites method to use.
+Now with the SpriteManager we can put the `getMultipleSprites` method to use.
+`getMultipleSprites` is a method used to get multiple sections of a sprite-sheet all in one call.
 
 ```java
 BufferedImage[] bup = characters.getMultipleSprites(0, 96, 32, 32, Direction.RIGHT, 3);
@@ -26,7 +26,7 @@ BufferedImage[] bleft = characters.getMultipleSprites(0, 32, 32, 32, Direction.R
 BufferedImage[] bright = characters.getMultipleSprites(0, 64, 32, 32, Direction.RIGHT, 3);
 ```
 
-Now we can initialize the Animations.
+Now lets actually create the animation.
 
 ```java
 up = new Animation(bup, 20, true, 0);
@@ -35,7 +35,7 @@ left = new Animation(bleft, 20, true, 2);
 right = new Animation(bright, 20, true, 3);
 ```
 
-Lets add them to a list.
+Next we add them to a list for easy use.
 
 ```java
 List<Animation> animations = new ArrayList<Animation>();
@@ -45,31 +45,32 @@ animations.add(left);
 animations.add(right);
 ```
 
-Finally lets initialize the AnimationManager with the animations.
+Finally we initialize a new `AnimationManager` with the animations we created. 
 
 ```java
 am = new AnimationManager(animations);
 ```
 
-In our player class we have a field named 'playerDirection' which keeps track of which way the player is facing, lets use this for our animation.
+# Playing the animation
+Now that we have our animations ready lets play them. Usually your player will have a variable telling you what direction they are facing, use this.
 
 ```java
 Direction d = player.getDirectionFacing();
 ```
 
-Now what we can do is start an animation based on which way we are facing.
+Now lets play the animation based on what way we are facing.
 
 ```java
 am.startAnimation(d == Direction.UP ? up : d == Direction.DOWN ? down : d == Direction.LEFT ? left : right);
 ```
 
-Now lets draw the current frame of the animation.
+Next, draw the current frame of the animation.
 
 ```java
 am.getCurrentPlayingAnimation().drawCurrentFrame(graphics, player.getX(), player.getY());
 ```
 
-Now in our tick method we can update the animation.
+Finally, in the tick method we update the animation.
 
 ```java
 if (am.getCurrentPlayingAnimation() != null) {
