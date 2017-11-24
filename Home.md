@@ -14,3 +14,10 @@ Next we must get textures for our game. We must also create a new world where we
 # Creating animations
 Animations are essential for characters in your game, while this isn't required animations make your game look more polished. [HERE](https://github.com/Vrekt/Lunar/wiki/animations) is where you can find the animation tutorial.
 
+# Playing sound and getting input from the player.
+Playing sounds and getting input can be found [here](https://github.com/Vrekt/Lunar/wiki/sound-and-input).
+
+# Capturing screenshots
+Currently Lunar has many helpful utilities, this includes the `Capture` utility.
+Capturing screenshots can be found [here](https://github.com/Vrekt/Lunar/wiki/utilities)
+
