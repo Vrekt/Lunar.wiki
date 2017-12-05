@@ -12,8 +12,6 @@ Here is an example of a basic GameState.
 
 ```java
 public class MainState extends GameState {
-	private Player myPlayer;
-	private MyWorld world;
 
 	public MainState(int priority) {
 		super(priority);
@@ -26,13 +24,18 @@ public class MainState extends GameState {
 
 	@Override
 	public void onDraw(Graphics graphics) {
-		world.onDraw(graphics);
+		// update game graphics
 	}
 
 	@Override
 	public void onTick() {
-		player.updateEntity();
-		world.onTick();
+		// update entity/world logic.
 	}
 }
+```
+
+Now you can push it to the game stack.
+
+```java
+game.addToStack(new MainState(0));
 ```
