@@ -15,11 +15,6 @@ public class MainState extends GameState {
 
 	public MainState(int priority) {
 		super(priority);
-
-		myPlayer = new Player(params);
-		world = new MyWorld("world1", 600, 400);
-		world.addEntity(player);
-
 	}
 
 	@Override
